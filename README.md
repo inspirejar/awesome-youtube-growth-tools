@@ -38,6 +38,7 @@
 - **[Canva](https://www.canva.com)** — Design tool with templates for YouTube thumbnails and channel art.
 - **[Photopea](https://www.photopea.com)** — Free browser-based image editor with a Photoshop-like interface, usable for thumbnail design.
 - **[Shotcut](https://shotcut.org)** — Free, open-source cross-platform video editor.
+- **[Valmera](https://valmera.io/ai-video-editor)** — Browser-based AI video editor that trims uploaded footage, adds captions and reframes clips from a written brief, with previews and MP4 export.
 
 ## Promotion & Growth Services
 
