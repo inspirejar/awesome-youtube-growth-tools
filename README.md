@@ -36,6 +36,7 @@
 - **[Adobe Premiere Pro](https://www.adobe.com/products/premiere.html)** — Subscription-based, industry-standard video editing software.
 - **[CapCut](https://www.capcut.com)** — Free cross-platform editor, widely used for short-form video.
 - **[Canva](https://www.canva.com)** — Design tool with templates for YouTube thumbnails and channel art.
+- **[Clipping AI](https://clippingai.org/)** — Finds excerpts in interviews and lets YouTube creators adjust cuts and captions before exporting vertical Shorts.
 - **[Photopea](https://www.photopea.com)** — Free browser-based image editor with a Photoshop-like interface, usable for thumbnail design.
 - **[Shotcut](https://shotcut.org)** — Free, open-source cross-platform video editor.
 
