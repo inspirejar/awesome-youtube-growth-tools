@@ -16,6 +16,7 @@
 
 ## Analytics & Channel Insights
 
+- **[CalcDaily YouTube Watch Time Calculator](https://calcdaily.app/creators/youtube-watch-time-calculator)** — Calculates the views needed to reach a watch-hours target and estimates how long it will take at a given monthly rate.
 - **[Social Blade](https://socialblade.com)** — Tracks public YouTube channel statistics and historical growth trends.
 - **[TubeBuddy](https://www.tubebuddy.com)** — Browser extension for channel management, A/B thumbnail testing, and analytics.
 - **[vidIQ](https://vidiq.com)** — Dashboard and browser extension providing keyword scoring, channel audits, and competitor tracking.
