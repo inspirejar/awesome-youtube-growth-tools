@@ -50,7 +50,8 @@
 
 ## Content Planning & Scheduling
 
-- **[Notion](https://www.notion.so)** — Flexible workspace commonly used for content calendars and script drafting.
+- **[Notion](https://www.notion.so)** — Flexible workspace commonly used for content calendars - **[OfTale](https://oftale.com)** — Free, no-signup browser tool that splits pasted stories into timed beats with browser TTS voiceover preview and exports .txt scripts, .srt/.vtt subtitles, and 9:16 art prompts without rendering video. script drafting.
+- 
 - **[Trello](https://trello.com)** — Kanban-style board tool for planning video production pipelines.
 - **[Google Calendar](https://calendar.google.com)** — Widely used for scheduling recording, editing, and publishing deadlines.
 - **[Airtable](https://airtable.com)** — Spreadsheet-database hybrid for tracking video ideas and publishing schedules.
